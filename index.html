@@ -446,6 +446,23 @@
       color: var(--cyan);
       font-size: 13px;
     }
+    .flash-name {
+      animation: nameFlash 1.1s ease-in-out infinite;
+      font-weight: 800;
+    }
+    @keyframes nameFlash {
+      0%, 100% { color: var(--cyan); text-shadow: 0 0 10px rgba(115, 224, 208, 0.85); }
+      50% { color: #ffd54a; text-shadow: 0 0 14px rgba(255, 213, 74, 0.9); }
+    }
+    .site-logo {
+      flex: 0 0 auto;
+      height: 60px;
+      width: auto;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+      object-fit: contain;
+    }
+
 
     /* ---------- Lab Top Nav Bar ---------- */
     .lab-topbar {
@@ -1111,6 +1128,7 @@
     <!-- ==================== CHAPTER LIST HOME VIEW ==================== -->
     <div id="homeView">
       <header class="hero">
+        <img class="site-logo" src="logo.jpg" alt="FOCP Dry-Run Portal logo">
         <div class="brand-mark">FOCP</div>
         <div>
           <p class="eyebrow">NUST UNIVERSITY · CS-114 · C++17 Practice Portal</p>
@@ -1118,7 +1136,7 @@
           <p class="hero-copy">All 11 chapters · 550 interactive C++17 dry-run problems (50 per chapter). Pick any chapter below to open its full practice lab.</p>
         </div>
         <div class="hero-right">
-          <div class="credit-badge"><i></i> Made By Muhammad Aneeq Khan BSCS16-A</div>
+          <div class="credit-badge"><i></i> Made By <span class="flash-name">Muhammad Aneeq Khan</span> BSCS16-A</div>
           <div class="hero-tag"><span></span> 11 Chapters · 550 Problems</div>
         </div>
       </header>
@@ -1156,7 +1174,7 @@
       <section class="chapters-grid" id="chaptersGrid" aria-label="Chapters 1 to 11"></section>
 
       <footer class="home-footer">
-        <div><strong>Made By Muhammad Aneeq Khan BSCS16-A</strong> · Built to help fellow mates ace FOCP dry runs.</div>
+        <div><strong>Made By <span class="flash-name">Muhammad Aneeq Khan</span> BSCS16-A National Univesity of Science and Technology.</strong> This website is built for helping other students just like me to enhance their C++ coding skills.</div>
         <div>Chapters 1–11 · 50 dry-run questions per chapter · Saved locally in browser</div>
       </footer>
     </div>
@@ -1168,10 +1186,11 @@
           <button class="back-button" id="backToChaptersButton" type="button">← Back to Chapter List</button>
           <select class="chapter-switcher" id="chapterSwitcher" aria-label="Jump to another chapter"></select>
         </div>
-        <div class="lab-credit-mini">Made By <b>Muhammad Aneeq Khan BSCS16-A</b></div>
+        <div class="lab-credit-mini">Made By <b><span class="flash-name">Muhammad Aneeq Khan</span> BSCS16-A</b></div>
       </div>
 
       <header class="hero">
+        <img class="site-logo" src="logo.jpg" alt="FOCP Dry-Run Portal logo">
         <div class="brand-mark" id="labBrandMark"></div>
         <div>
           <p class="eyebrow" id="labEyebrow"></p>
